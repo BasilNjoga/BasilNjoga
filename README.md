@@ -1,8 +1,8 @@
-### <div align="center"> Hey, I'm Basil, a Computer and Software Engineer🧑‍🔧👨‍💻 </div>  
+### <div align="center"> Hey, I'm Basil, a Computer, Software & AI Engineer🧑‍🔧👨‍💻 </div>  
 <br/>
   
 
-- 🔭 I'M bUILDING SCALABLE AND SECURE SYSTEMS FOR AI AND HUMANS, REACH OUT IF INTERESTED
+- 🔭 I'm building scalabe and secure systems for humans and AI, reach out if interested...
 
 
 

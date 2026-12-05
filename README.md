@@ -2,7 +2,7 @@
 <br/>
   
 
-- 🔭 I'm building scalabe and secure systems for humans and AI, reach out if interested...
+- I'm building scalable and secure systems for humans and AI, reach out if interested...
 
 
 
